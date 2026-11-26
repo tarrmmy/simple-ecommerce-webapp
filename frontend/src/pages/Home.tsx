@@ -26,7 +26,10 @@ export default function Home() {
             <span className="eyebrow">New Arrival</span>
             <h1>Discover Our New Collection</h1>
             <p>Furniture, decor and everyday essentials, crafted to make every room feel like home.</p>
-            <Link to="/shop" className="btn btn-gold">BUY NOW</Link>
+            <div className="hero-actions">
+              <Link to="/shop" className="btn btn-gold">BUY NOW</Link>
+              <Link to="/auth?mode=signup" className="btn btn-outline">SIGN UP</Link>
+            </div>
           </div>
         </div>
       </section>

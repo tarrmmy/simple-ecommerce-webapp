@@ -2,11 +2,13 @@ import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import Auth from './pages/Auth'
 import Checkout from './pages/Checkout'
+import ForgotPassword from './pages/ForgotPassword'
 import Home from './pages/Home'
 import Pay from './pages/Pay'
 import OrderConfirm from './pages/OrderConfirm'
 import Orders from './pages/Orders'
 import ProductPage from './pages/ProductPage'
+import ResetPassword from './pages/ResetPassword'
 import Shop from './pages/Shop'
 
 export default function App() {
@@ -17,6 +19,8 @@ export default function App() {
         <Route path="shop" element={<Shop />} />
         <Route path="product/:id" element={<ProductPage />} />
         <Route path="auth" element={<Auth />} />
+        <Route path="forgot-password" element={<ForgotPassword />} />
+        <Route path="reset-password" element={<ResetPassword />} />
         <Route path="checkout" element={<Checkout />} />
         <Route path="orders/:id/pay" element={<Pay />} />
         <Route path="orders" element={<Orders />} />
